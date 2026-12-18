@@ -1,0 +1,10 @@
+export type { Ability } from './Ability';
+export { ConsultarIA } from './abilities/ConsultarIA';
+export { ConsumirApi } from './abilities/ConsumirApi';
+export { NavegarEnLaWeb } from './abilities/NavegarEnLaWeb';
+export { Actor } from './Actor';
+export { Interaction } from './Interaction';
+export type { Performable } from './Performable';
+export { Question } from './Question';
+export { Target } from './Target';
+export { Task } from './Task';

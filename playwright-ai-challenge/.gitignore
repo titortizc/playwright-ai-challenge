@@ -1,0 +1,15 @@
+node_modules/
+
+# Claves y sesión
+.env
+.auth/
+
+# Generados en cada ejecución
+.features-gen/
+allure-results/
+allure-report/
+playwright-report/
+test-results/
+
+# Archivo de bloqueo de Excel abierto
+~$*.xlsx
